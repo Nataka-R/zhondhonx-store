@@ -56,7 +56,7 @@ const PRODUCTS = [
     name: "Mika stoplamp",
     price: 160,
     description: "produk original dan layak pakai.",
-    image: "assets/Stoplamp v80.jpeg",
+    image: "Stoplamp v80.jpeg",
     shopeeUrl: "https://shopee.co.id/product/1903778344/54473419920?d_id=84b39&uls_trackid=57f9jnq0032m&utm_content=XkWQwXLSxtzJvZ7jZrADt29a7KD"
   },
   {
