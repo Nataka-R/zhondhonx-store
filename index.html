@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c2c">
+  <meta name="description" content="Katalog sparepart dan aksesori motor klasik ZHONDHONX STORE. Pilih motor, temukan sparepart, dan lanjutkan pembelian melalui Shopee.">
+  <title>ZHONDHONX STORE — Sparepart Motor Klasik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>EST. FOR CLASSIC RIDES</span><span>SPAREPART & AKSESORIS MOTOR</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" id="brandHome" aria-label="ZHONDHONX STORE - Beranda">
+      <img src="assets/logo-zhondhonx.webp" alt="Logo ZHONDHONX STORE">
+      <span class="brand-copy"><strong>ZHONDHON<span>X</span></strong><small>STORE • CLASSIC MOTOR PARTS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="nav-link active" data-nav="home">Home</a>
+      <a href="#motor" class="nav-link" data-nav="motor">Katalog Motor</a>
+      <a href="#about" class="nav-link" data-nav="about">Tentang</a>
+      <a class="nav-shop" id="shopHeader" href="#" target="_blank" rel="noopener">Kunjungi Shopee <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grain"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><i></i> CLASSIC MOTOR PARTS • INDONESIA</p>
+        <h1>RAWAT LEGENDA.<br><em>JAGA CERITANYA.</em></h1>
+        <p class="hero-desc">Temukan sparepart dan aksesori untuk motor klasik kesayanganmu. Pilih tipe motor, jelajahi katalog, lalu lanjutkan pembelian melalui Shopee.</p>
+        <div class="hero-actions">
+          <a href="#motor" class="btn-primary">JELAJAHI KATALOG <span>→</span></a>
+          <a href="#about" class="btn-quiet">KENALI TOKO</a>
+        </div>
+        <div class="hero-meta"><span><b>07</b> PILIHAN MOTOR</span><span class="meta-line"></span><span>CLASSIC NEVER DIES</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi motor klasik">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-number">01<span>/07</span></div>
+        <div class="hero-logo-frame"><img src="assets/logo-zhondhonx.webp" alt="ZHONDHONX STORE dengan ilustrasi motor klasik"></div>
+        <div class="vertical-label">SPAREPART • ACCESSORIES • CLASSIC</div>
+      </div>
+      <div class="hero-bottom"><span>BUILT FOR THE CLASSICS</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="category-section section-pad" id="motor">
+      <div class="section-heading">
+        <div><p class="eyebrow dark"><i></i> PILIH MOTOR ANDA</p><h2>KATALOG <em>MOTOR</em></h2></div>
+        <p class="section-note">Pilih jenis motor untuk melihat seluruh sparepart yang tersedia. Tidak perlu memilih kategori komponen lagi.</p>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+      <div class="catalog-view hidden" id="catalogView">
+        <div class="catalog-top">
+          <button class="back-button" id="backButton">← <span>Kembali ke pilihan motor</span></button>
+          <div class="catalog-title"><p class="eyebrow dark"><i></i> KATALOG SPAREPART</p><h2 id="catalogMotorName">YAMAHA V75</h2></div>
+          <span class="stock-count" id="stockCount">0 PRODUK</span>
+        </div>
+        <div class="catalog-tools">
+          <label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Cari nama sparepart..." autocomplete="off"><kbd>/</kbd></label>
+          <select id="sortSelect" aria-label="Urutkan produk">
+            <option value="default">Urutkan: Default</option>
+            <option value="low">Harga: Termurah</option>
+            <option value="high">Harga: Termahal</option>
+            <option value="name">Nama: A–Z</option>
+          </select>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">⚙</div>
+          <p class="eyebrow dark">KATALOG SEDANG DISIAPKAN</p>
+          <h3>Belum ada produk untuk motor ini.</h3>
+          <p>Produk akan ditampilkan di sini setelah data foto, nama, harga, dan tautan Shopee ditambahkan oleh pengelola toko.</p>
+          <button class="outline-button" id="emptyBack">← PILIH MOTOR LAIN</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise" id="about">
+      <div class="promise-mark">ZX</div>
+      <div class="promise-copy"><p class="eyebrow"><i></i> ZHONDHONX STORE</p><h2>UNTUK MOTOR YANG<br><em>PUNYA CERITA.</em></h2><p>Kami menghadirkan katalog digital agar pencarian sparepart motor klasik terasa lebih praktis. Temukan tipe motormu, cek produk yang tersedia, dan kunjungi halaman produk di Shopee saat tautan pembelian sudah aktif.</p></div>
+      <div class="promise-stamp"><span>KEEP IT</span><strong>CLASSIC</strong><span>KEEP IT RUNNING</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-brand"><img src="assets/logo-zhondhonx.webp" alt="Logo ZHONDHONX STORE"><div><strong>ZHONDHONX STORE</strong><span>SPAREPART & AKSESORIS MOTOR</span></div></div>
+      <p>Katalog sparepart motor klasik. Pilih motor dan temukan komponen yang kamu cari.</p>
+      <a id="shopFooter" href="#" target="_blank" rel="noopener" class="footer-shop">BUKA TOKO SHOPEE ↗</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> ZHONDHONX STORE</span><span>MADE FOR CLASSIC MOTOR ENTHUSIASTS</span><a href="#home">KEMBALI KE ATAS ↑</a></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
